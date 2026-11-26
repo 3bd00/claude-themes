@@ -1,0 +1,6 @@
+{
+  "name": "firefly-meadow",
+  "version": "0.1.0",
+  "description": "A cozy dusk meadow theme: midnight-blue sky, tall grass, and fireflies that multiply as the context window fills.",
+  "types": "./types/index.d.ts"
+}

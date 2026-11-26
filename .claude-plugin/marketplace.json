@@ -1,0 +1,14 @@
+{
+  "name": "claude-themes",
+  "description": "Themes (mods) for the Claude desktop and mobile apps.",
+  "owner": {
+    "name": "3bd00"
+  },
+  "plugins": [
+    {
+      "name": "firefly-meadow",
+      "source": "./firefly-meadow",
+      "description": "A cozy dusk meadow theme: midnight-blue sky, tall grass, and fireflies that multiply as the context window fills."
+    }
+  ]
+}
